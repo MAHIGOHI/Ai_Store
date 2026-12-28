@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — AI Store</title>
+  <style>
+    :root {
+      --bg: #F5F7FC;
+      --surface: rgba(255, 255, 255, 0.92);
+      --border: rgba(15, 23, 42, 0.08);
+      --ink: #0F172A;
+      --muted: #475569;
+      --accent: #5B4CE6;
+      --accent-soft: rgba(91, 76, 230, 0.10);
+      --shadow: 0 14px 36px -14px rgba(15, 23, 42, 0.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #090D16;
+        --surface: rgba(17, 24, 39, 0.92);
+        --border: rgba(255, 255, 255, 0.10);
+        --ink: #F1F5F9;
+        --muted: #94A3B8;
+        --accent: #818CF8;
+        --accent-soft: rgba(129, 140, 248, 0.16);
+        --shadow: 0 16px 40px -12px rgba(0, 0, 0, 0.55);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(ellipse at 92% 4%, rgba(91, 76, 230, 0.14), transparent 40%),
+        radial-gradient(ellipse at 6% 24%, rgba(14, 165, 233, 0.10), transparent 36%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.68;
+      padding: 28px 16px 56px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 8px; }
+    .meta { font-size: 13px; color: var(--muted); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 750;
+      letter-spacing: -0.015em;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+    p { font-size: 14.5px; color: var(--muted); margin-bottom: 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul { padding-left: 20px; margin: 8px 0 10px; }
+    li { font-size: 14.5px; color: var(--muted); margin-bottom: 7px; }
+    strong { color: var(--ink); }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; word-break: break-word; }
+    a:hover { text-decoration: underline; }
+    .highlight {
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-top: 10px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 26px;
+    }
+    .nav-links { margin-top: 10px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <span class="badge">AI Store • LINS IO</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 28, 2026 &nbsp;|&nbsp; App: AI Store (com.snpixel.aistore)</p>
+    </header>
+
+    <section class="card">
+      <h2>1. Overview</h2>
+      <p><strong>AI Store</strong> (operated by <strong>LINS IO</strong>) is an AI tools directory and utility app offering access to 1,000+ curated third-party AI tools, a Prompt Generator, a local Prompt Vault, a Social Content Generator, latest AI updates, AI jobs &amp; courses, and a community space.</p>
+      <p>This Privacy Policy explains what information is processed when you use AI Store, how third-party services such as <strong>Cloudflare Workers AI</strong> and <strong>Google AdMob</strong> handle data, and how you can contact us.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Information Stored Locally on Your Device</h2>
+      <p>AI Store does not require you to create an account to browse AI tools. The following data is stored locally on your device using app preferences and browser storage:</p>
+      <ul>
+        <li><strong>Prompt Vault &amp; Bookmarks:</strong> Saved prompts and favourite AI tools are stored locally on your device.</li>
+        <li><strong>App Preferences:</strong> Theme choice (Light or Dark mode) and daily generation usage counters are kept on your device.</li>
+        <li><strong>Community Profile Name:</strong> If you participate in the AI Store Community, your chosen display handle and avatar preference are stored locally and sent with the messages you choose to post.</li>
+      </ul>
+      <p>You can clear locally stored data at any time by clearing the app's storage in your Android settings or uninstalling the app.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Cloudflare Workers AI (Prompt &amp; Content Generation)</h2>
+      <p>AI Store uses <strong>Cloudflare Workers</strong> and <strong>Cloudflare Workers AI</strong> to power AI-assisted features, including the <strong>Prompt Generator</strong>, <strong>Social Content Generator</strong>, AI news feed delivery, and <strong>@AIStore</strong> replies in the Community space.</p>
+      <ul>
+        <li>When you submit a topic, prompt request, content generation input, or AI question, that text input is transmitted securely over HTTPS to our Cloudflare Worker endpoints and processed by Cloudflare Workers AI models to generate the response.</li>
+        <li>Please do not enter passwords, financial details, government IDs, medical records, or any other sensitive personal information into AI input fields.</li>
+      </ul>
+      <div class="highlight">
+        <strong>Cloudflare Privacy &amp; Workers AI Links:</strong><br>
+        &bull; Cloudflare Privacy Policy: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">https://www.cloudflare.com/privacypolicy/</a><br>
+        &bull; Cloudflare Workers AI Documentation: <a href="https://developers.cloudflare.com/workers-ai/" target="_blank" rel="noopener noreferrer">https://developers.cloudflare.com/workers-ai/</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>4. Third-Party AI Tools Directory (1,000+ External Tools)</h2>
+      <p>AI Store serves as a directory linking to <strong>1,000+ independent third-party AI tools</strong>, websites, AI jobs, and online courses.</p>
+      <div class="highlight">
+        <strong>Separate Privacy Policies Apply:</strong> Each of the 1,000+ external AI tools, job portals, and course platforms listed in AI Store is owned and operated by its respective third-party provider and has its <strong>own separate Privacy Policy and Terms of Service</strong>.
+      </div>
+      <p style="margin-top: 10px;">Once you tap a link to open any external AI tool or website, you leave AI Store. LINS IO does not control, access, or take responsibility for the data collection, cookies, accounts, or privacy practices of those third-party AI tools. We recommend reviewing the privacy policy of every external tool before signing up or sharing data there.</p>
+    </section>
+
+    <section class="card">
+      <h2>5. Google AdMob &amp; Advertising</h2>
+      <p>AI Store uses <strong>Google AdMob</strong> to display advertisements (including banner, interstitial, and optional rewarded ads to unlock extra generation credits) to keep the app free.</p>
+      <p>Google AdMob and its advertising partners may automatically collect certain information such as your device's Advertising ID, IP address, general device diagnostics, and ad interaction data in order to serve, personalize (where permitted), limit frequency, prevent fraud, and measure ad performance.</p>
+      <p>You can manage or reset your Advertising ID and opt out of ad personalization at any time in your Android device's <strong>Settings &rarr; Google &rarr; Ads</strong>.</p>
+      <div class="highlight">
+        <strong>Google AdMob &amp; Ads Policy Links:</strong><br>
+        &bull; Google Advertising Policies &amp; Technologies: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/ads</a><br>
+        &bull; How Google Uses Information from Apps &amp; Sites: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a><br>
+        &bull; Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a><br>
+        &bull; Google AdMob Policies &amp; Restrictions: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">https://support.google.com/admob/answer/6128543</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>6. Community Space</h2>
+      <p>Messages you voluntarily post in the <strong>AI Store Community</strong> are visible to other users of the community. Never share phone numbers, email addresses, passwords, or private personal information in public chat messages.</p>
+    </section>
+
+    <section class="card">
+      <h2>7. Children's Privacy</h2>
+      <p>AI Store is intended for a general audience and is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has shared personal data via our community or support channels, please contact us so we can remove it promptly.</p>
+    </section>
+
+    <section class="card">
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect app updates, new features, or policy requirements. Any changes will be posted on this page with an updated effective date.</p>
+    </section>
+
+    <section class="card">
+      <h2>9. Contact Us</h2>
+      <p>If you have any questions, privacy concerns, or data removal requests regarding AI Store, please contact us at:</p>
+      <p><strong>Developer:</strong> LINS IO<br>
+         <strong>Email:</strong> <a href="mailto:linsio.official@gmail.com">linsio.official@gmail.com</a></p>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 LINS IO. All rights reserved.</p>
+      <div class="nav-links">
+        <a href="Privacy.html">Privacy Policy</a>
+        <span>&bull;</span>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
